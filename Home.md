@@ -6,6 +6,5 @@ Two projects will be described here:
 ![double led ring neopixel glasses](https://media.giphy.com/media/YWW8ml5HvYLsD4dorr/giphy.gif)
 
 hello
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
-
+![Alt Text](https://media.giphy.com/media/35EsbaDsScalFRS1EW/giphy.gif)
 
