@@ -5,4 +5,7 @@ Two projects will be described here:
 2: A double ring of leds that can pimp your glasses to the sky
 ![double led ring neopixel glasses](https://media.giphy.com/media/YWW8ml5HvYLsD4dorr/giphy.gif)
 
+hello
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+
 
